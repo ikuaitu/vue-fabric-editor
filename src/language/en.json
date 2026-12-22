@@ -105,6 +105,8 @@
   "insert": "Insert",
   "insertFile": {
     "insert": "insert",
+    "generate_image": "Generate image",
+    "generate_failed": "Could not insert the generated image.",
     "insert_picture": "Insert picture",
     "insert_SVG": "Insert SVG",
     "insert_PSD": "insert PSD",

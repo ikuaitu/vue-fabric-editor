@@ -478,3 +478,29 @@ Note: If you encounter technical problems, you are expected to use issue Discuss
 ## License
 
 Licensed under the [MIT](./LICENSE) License.
+
+### Optional local image generator
+
+A browser host can define `window.generateRaster` before the editor starts.
+Return a promise for a PNG, JPEG or WebP Blob, or null to cancel.
+The callback gets no canvas data. With no callback the menu is unchanged.
+
+For an offline check, place this block in the HTML head before the app script.
+
+```html
+<script>
+window.generateRaster = () => new Promise(resolve => {
+  const tile = document.createElement('canvas');
+  tile.width = 80;
+  tile.height = 40;
+  const ctx = tile.getContext('2d');
+  ctx.fillStyle = 'teal';
+  ctx.fillRect(0, 0, tile.width, tile.height);
+  tile.toBlob(resolve);
+});
+</script>
+```
+
+Choose **Insert → Generate image**. Check that the teal rectangle appears,
+then undo and redo. Returning `Promise.resolve(null)` should leave the canvas
+unchanged.
