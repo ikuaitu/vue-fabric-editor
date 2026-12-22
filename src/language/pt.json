@@ -37,6 +37,8 @@
   "insertFile": {
     "remarks": "插入文件",
     "insert": "insert",
+    "generate_image": "Gerar imagem",
+    "generate_failed": "Não foi possível inserir a imagem gerada.",
     "insert_picture": "Insert picture",
     "insert_SVG": "Insert SVG",
     "insert_SVGStr": "Insert SVG String",

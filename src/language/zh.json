@@ -161,6 +161,8 @@
   },
   "insertFile": {
     "insert": "插入",
+    "generate_image": "生成图片",
+    "generate_failed": "无法插入生成的图片。",
     "insert_picture": "插入图片",
     "insert_SVG": "插入SVG元素",
     "insert_SVGStr": "插入SVG字符",
